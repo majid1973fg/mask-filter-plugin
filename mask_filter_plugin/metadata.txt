@@ -1,0 +1,21 @@
+[general]
+name=Mask Filter Plugin
+qgisMinimumVersion=3.0
+qgisMaximumVersion=3.99
+description=Deletes features outside a polygon mask and those not containing 'MR' in the 'TYP' field.
+about=This plugin provides two main functions: it deletes all features outside a selected mask polygon layer and removes features from the active layer that do not contain 'MR' in the 'TYP' field. Useful for spatial data cleaning and filtering.
+version=1.0
+author=Majid
+email=majidhamed73@yahoo.com
+repository=https://github.com/majidhamed73/mask-filter-plugin
+changelog=Initial release of the Mask Filter Plugin.
+experimental=False
+deprecated=False
+tags=filter, mask, polygon, delete, QGIS, vector
+homepage=https://github.com/majidhamed73/mask-filter-plugin
+tracker=https://github.com/majidhamed73/mask-filter-plugin/issues
+icon=icon.png
+category=Vector
+plugin_dependencies=
+server=False
+hasProcessingProvider=False
